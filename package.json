@@ -107,12 +107,12 @@
   "icon": "icon.png",
   "repository": {
     "type": "git",
-    "url": ""
+    "url": "https://github.com/bhargaviHQ/inline-code-explainer.git"
   },
   "bugs": {
-    "url": ""
+    "url": "https://github.com/bhargaviHQ/inline-code-explainer/issues"
   },
-  "homepage": "",
+  "homepage": "https://github.com/bhargaviHQ/inline-code-explainer#readme",
   "keywords": [
     "AI",
     "code",
