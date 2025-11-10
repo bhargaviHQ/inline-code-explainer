@@ -36,7 +36,7 @@ A VS Code extension that provides AI-powered code explanations using Groq or Ope
 
 1. Clone this repository:
    ```bash
-   git clone <repository-url>
+   git clone [https://github.com/bhargaviHQ/inline-code-explainer](https://github.com/bhargaviHQ/inline-code-explainer)
    cd inline-code-explainer
    ```
 
